@@ -1,14 +1,20 @@
-LICENSE
-README.md
-cat.jpg
-list.txt
-ls1.txt
-ls2.txt
-new.txt
-soccer.jpg
-test.0409
-test0409
-test1
-test2
-test3
-다운로드.jpg
+total 111
+drwxr-xr-x 1 YUHAN 197121     0 Apr 30 15:08 ./
+drwxr-xr-x 1 YUHAN 197121     0 Apr 16 15:04 ../
+drwxr-xr-x 1 YUHAN 197121     0 Apr 30 15:08 .git/
+-rw-r--r-- 1 YUHAN 197121  7788 Apr 16 15:04 .gitignore
+-rw-r--r-- 1 YUHAN 197121   988 Apr 30 15:08 3way.txt
+-rw-r--r-- 1 YUHAN 197121 35823 Apr 16 15:04 LICENSE
+-rw-r--r-- 1 YUHAN 197121   102 Apr 16 15:04 README.md
+-rw-r--r-- 1 YUHAN 197121 13974 Apr 16 15:04 cat.jpg
+-rw-r--r-- 1 YUHAN 197121   810 Apr 16 15:04 list.txt
+-rw-r--r-- 1 YUHAN 197121   129 Apr 30 14:48 ls1.txt
+-rw-r--r-- 1 YUHAN 197121     0 May  7 13:30 ls2.txt
+-rw-r--r-- 1 YUHAN 197121   120 Apr 16 15:16 new.txt
+-rw-r--r-- 1 YUHAN 197121  9467 Apr 16 15:04 soccer.jpg
+-rw-r--r-- 1 YUHAN 197121     0 Apr 16 15:04 test.0409
+-rw-r--r-- 1 YUHAN 197121     0 Apr 16 15:04 test0409
+-rw-r--r-- 1 YUHAN 197121     0 Apr 16 15:04 test1
+-rw-r--r-- 1 YUHAN 197121     0 Apr 16 15:04 test2
+-rw-r--r-- 1 YUHAN 197121     0 Apr 16 15:04 test3
+-rw-r--r-- 1 YUHAN 197121 17357 Apr 16 15:04 다운로드.jpg
